@@ -13,6 +13,7 @@
 <td width="50%" valign="top"><picture><img src="assets/profile/kelip.webp" width="100%" alt="Kelip wordmark with scrapbook stickers: cherries, a star, a camera and a scooter."></picture><br><strong>Kelip</strong><br>An iPhone app for making scrapbooks with friends.<br><a href="https://feboyfierlyan.com/projects/kelip">Case study →</a></td>
 <td width="50%" valign="top"><picture><img src="assets/profile/bito.webp" width="100%" alt="Bito, a green desktop character, with a reminder and a checklist."></picture><br><strong>Bito</strong><br>A small desktop friend that cuts a deadline into steps.<br><a href="https://feboyfierlyan.com/projects/bito">Case study →</a></td>
 </tr>
+<tr></tr>
 <tr>
 <td width="50%" valign="top"><picture><img src="assets/profile/pas.webp" width="100%" alt="PAS mascot beside two phones showing a production plan."></picture><br><strong>PAS</strong><br>Tells a small food business how much to make today, and why.<br><a href="https://feboyfierlyan.com/projects/pas">Case study →</a></td>
 <td width="50%" valign="top"><picture><img src="assets/profile/jarilingo.webp" width="100%" alt="JariLingo on two phones: a lesson list and a hand sign being checked."></picture><br><strong>JariLingo</strong><br>Learn Indonesian sign language with an iPhone camera.<br><a href="https://feboyfierlyan.com/projects/jarilingo">Case study →</a></td>
