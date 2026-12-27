@@ -9,8 +9,8 @@ The project previews are original, already-public assets from my repositories an
 | `jarilingo.png` | [JariLingo case study](https://feboyfierlyan.com/projects/jarilingo) | Published lesson/feedback screens, served at 1024 px by the portfolio CDN. |
 | `chronodown.png` | [ChronoDown case study](https://feboyfierlyan.com/projects/chronodown) | Published macOS product preview, served at 1024 px by the portfolio CDN. |
 | `gimtex.svg` | [gimtex source](https://github.com/feboyfierlyan/gimtex) | Typeset actual CLI output; fixture and command documented in `projects/gimtex.md`. |
-| `pole/*.webp` | [Portfolio](https://feboyfierlyan.com/) | Pole rendered from the portfolio's 3D scene; boards use its published project banners. Sliced so each sign has its own link. `-dark` and `-light` differ in text, ground line and pole joints. |
+| `profile/*.webp` | [Portfolio](https://feboyfierlyan.com/) | `hero-*` is rendered from the portfolio's 3D scene; project images are its published banners with rounded corners. |
 
-Captured on 20 September 2026; `pole/` on 27 December 2026. All profile images are stored in this repository so the README does not depend on a third-party badge or screenshot service.
+Captured on 20 September 2026; `profile/` on 27 December 2026. All profile images are stored in this repository so the README does not depend on a third-party badge or screenshot service.
 
 Keep the visible copy in the README as well as inside images. Include meaningful alt text, check both GitHub themes, and verify that project links are still public when updating the showcase.

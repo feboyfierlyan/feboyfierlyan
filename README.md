@@ -1,30 +1,31 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.webp"><img src="assets/profile/hero-light.webp" width="100%" alt="I’m Boy, a computer engineer who designs. I make apps, desktop tools and characters. I study computer engineering in Surabaya, lead the embedded division at Google Developer Group on campus and take freelance work. Right now I’m making Kelip and Bito."></picture>
+
 <p>
-<a href="https://feboyfierlyan.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/intro-dark.webp"><img src="assets/pole/intro-light.webp" width="100%" align="top" alt="I’m Boy, a computer engineer who designs. I make apps, desktop tools and characters. A Surabaya street pole carries my photo, a Say hi sign, a See my work sign and a traffic light."></picture></a>
-<a href="https://feboyfierlyan.com/projects/kelip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/kelip-dark.webp"><img src="assets/pole/kelip-light.webp" width="100%" align="top" alt="Kelip: an iPhone app for making scrapbooks with friends."></picture></a>
-<a href="https://feboyfierlyan.com/projects/bito"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/bito-dark.webp"><img src="assets/pole/bito-light.webp" width="100%" align="top" alt="Bito: a small desktop friend that cuts a deadline into steps."></picture></a>
-<a href="https://feboyfierlyan.com/projects/pas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/pas-dark.webp"><img src="assets/pole/pas-light.webp" width="100%" align="top" alt="PAS: tells a small food business how much to make today, and why."></picture></a>
-<a href="https://feboyfierlyan.com/projects/jarilingo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/jarilingo-dark.webp"><img src="assets/pole/jarilingo-light.webp" width="100%" align="top" alt="JariLingo: learn Indonesian sign language with an iPhone camera."></picture></a>
-<a href="https://feboyfierlyan.com/projects/oneflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/oneflow-dark.webp"><img src="assets/pole/oneflow-light.webp" width="54.5%" align="top" alt="OneFlow: stock and sales for a honey company."></picture></a><a href="https://github.com/feboyfierlyan/nodi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/nodi-dark.webp"><img src="assets/pole/nodi-light.webp" width="45.5%" align="top" alt="Nodi: custom PCB companion, CAD stage."></picture></a>
-<a href="https://feboyfierlyan.com/projects/chronodown"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/chronodown-dark.webp"><img src="assets/pole/chronodown-light.webp" width="54.5%" align="top" alt="ChronoDown: Mac timer for live events."></picture></a><a href="https://feboyfierlyan.com/projects/gimtex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/gimtex-dark.webp"><img src="assets/pole/gimtex-light.webp" width="45.5%" align="top" alt="gimtex: turns a repository into one file for AI."></picture></a>
-<a href="https://feboyfierlyan.com/projects/kohs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/kohs-dark.webp"><img src="assets/pole/kohs-light.webp" width="54.5%" align="top" alt="Kohs!: block puzzle with an opponent."></picture></a><a href="https://feboyfierlyan.com/projects/villavibe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/villavibe-dark.webp"><img src="assets/pole/villavibe-light.webp" width="45.5%" align="top" alt="VillaVibe: find, book and pay for a villa."></picture></a>
+<a href="mailto:boy@feboyfierlyan.com"><img src="assets/profile/say-hi.webp" height="56" alt="Say hi"></a>&nbsp;
+<a href="https://feboyfierlyan.com/#kelip"><img src="assets/profile/see-my-work.webp" height="56" alt="See my work"></a>&nbsp;
+<a href="https://www.linkedin.com/in/feboyfierlyan/"><img src="assets/profile/linkedin.webp" height="56" alt="LinkedIn"></a>
 </p>
 
-[See all my work →](https://feboyfierlyan.com/#kelip) · [LinkedIn](https://www.linkedin.com/in/feboyfierlyan/) · [Say hi](mailto:boy@feboyfierlyan.com)
+## My work
 
-<details>
-<summary>Everything above as text</summary>
+<table>
+<tr>
+<td width="50%" valign="top"><picture><img src="assets/profile/kelip.webp" width="100%" alt="Kelip wordmark with scrapbook stickers: cherries, a star, a camera and a scooter."></picture><br><strong>Kelip</strong><br>An iPhone app for making scrapbooks with friends.<br><a href="https://feboyfierlyan.com/projects/kelip">Case study →</a></td>
+<td width="50%" valign="top"><picture><img src="assets/profile/bito.webp" width="100%" alt="Bito, a green desktop character, with a reminder and a checklist."></picture><br><strong>Bito</strong><br>A small desktop friend that cuts a deadline into steps.<br><a href="https://feboyfierlyan.com/projects/bito">Case study →</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><picture><img src="assets/profile/pas.webp" width="100%" alt="PAS mascot beside two phones showing a production plan."></picture><br><strong>PAS</strong><br>Tells a small food business how much to make today, and why.<br><a href="https://feboyfierlyan.com/projects/pas">Case study →</a></td>
+<td width="50%" valign="top"><picture><img src="assets/profile/jarilingo.webp" width="100%" alt="JariLingo on two phones: a lesson list and a hand sign being checked."></picture><br><strong>JariLingo</strong><br>Learn Indonesian sign language with an iPhone camera.<br><a href="https://feboyfierlyan.com/projects/jarilingo">Case study →</a></td>
+</tr>
+</table>
 
-I'm Boy, a computer engineer who designs. I make apps, desktop tools and characters.
+**More:** [OneFlow](https://feboyfierlyan.com/projects/oneflow) · [Nodi](https://github.com/feboyfierlyan/nodi) · [ChronoDown](https://feboyfierlyan.com/projects/chronodown) · [gimtex](https://github.com/feboyfierlyan/gimtex) · [Kohs!](https://feboyfierlyan.com/projects/kohs) · [VillaVibe](https://feboyfierlyan.com/projects/villavibe)
 
-- **[Kelip](https://feboyfierlyan.com/projects/kelip)**: an iPhone app for making scrapbooks with friends.
-- **[Bito](https://feboyfierlyan.com/projects/bito)**: a small desktop friend that cuts a deadline into steps.
-- **[PAS](https://feboyfierlyan.com/projects/pas)**: tells a small food business how much to make today, and why. [Source](https://github.com/feboyfierlyan/pas-app)
-- **[JariLingo](https://feboyfierlyan.com/projects/jarilingo)**: learn Indonesian sign language with an iPhone camera. [Engineering notes](projects/jarilingo.md)
-- **[OneFlow](https://feboyfierlyan.com/projects/oneflow)**: stock and sales for a honey company.
-- **[Nodi](https://github.com/feboyfierlyan/nodi)**: a companion charm on a custom PCB. CAD render; the physical hardware has not been tested.
-- **[ChronoDown](https://feboyfierlyan.com/projects/chronodown)**: a Mac timer for live events. [Engineering notes](projects/chronodown.md)
-- **[gimtex](https://feboyfierlyan.com/projects/gimtex)**: a command line tool that turns a repository into one file for an AI model. [Source](https://github.com/feboyfierlyan/gimtex) · [Example workflow](projects/gimtex.md)
-- **[Kohs!](https://feboyfierlyan.com/projects/kohs)**: a block puzzle with an opponent.
-- **[VillaVibe](https://feboyfierlyan.com/projects/villavibe)**: find, book and pay for a villa in one app. [Source](https://github.com/feboyfierlyan/VillaVibe)
+## What I work with
 
-</details>
+<table>
+<tr><td>Phones</td><td>SwiftUI, Flutter, React Native, Capacitor</td></tr>
+<tr><td>Computers</td><td>Swift, AppKit, Electron, Rust, Supabase</td></tr>
+<tr><td>Motion</td><td>Rive, three.js</td></tr>
+<tr><td>Models</td><td>CoreML, TensorFlow</td></tr>
+</table>
