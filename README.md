@@ -1,7 +1,7 @@
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-pole-dark.webp"><img src="assets/profile/hero-pole-light.webp" width="50%" align="right" alt="A Surabaya street pole with my photo, a Say hi sign, a See my work sign and a traffic light."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-intro-dark.webp"><img src="assets/profile/hero-intro-light.webp" width="42%" align="top" alt="I’m Boy, a computer engineer who designs. I make apps, desktop tools and characters."></picture>
-<a href="https://feboyfierlyan.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-button-dark.webp"><img src="assets/profile/hero-button-light.webp" width="27%" align="top" alt="feboyfierlyan.com"></picture></a>
+<a href="https://feboyfierlyan.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-button-dark.webp"><img src="assets/profile/hero-button-light.webp" width="17.5%" align="top" alt="feboyfierlyan.com"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-about-dark.webp"><img src="assets/profile/hero-about-light.webp" width="42%" align="top" alt="I study computer engineering in Surabaya. I lead the embedded division at Google Developer Group on campus and take freelance work. Right now I’m making Kelip and Bito."></picture>
 </p>
 
