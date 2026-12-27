@@ -9,7 +9,7 @@
 <a href="https://feboyfierlyan.com/projects/kohs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/kohs-dark.webp"><img src="assets/pole/kohs-light.webp" width="54.5%" align="top" alt="Kohs!: block puzzle with an opponent."></picture></a><a href="https://feboyfierlyan.com/projects/villavibe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pole/villavibe-dark.webp"><img src="assets/pole/villavibe-light.webp" width="45.5%" align="top" alt="VillaVibe: find, book and pay for a villa."></picture></a>
 </p>
 
-[See all my work →](https://feboyfierlyan.com/#work) · [LinkedIn](https://www.linkedin.com/in/feboyfierlyan/) · [Say hi](mailto:boy@feboyfierlyan.com)
+[See all my work →](https://feboyfierlyan.com/#kelip) · [LinkedIn](https://www.linkedin.com/in/feboyfierlyan/) · [Say hi](mailto:boy@feboyfierlyan.com)
 
 <details>
 <summary>Everything above as text</summary>
